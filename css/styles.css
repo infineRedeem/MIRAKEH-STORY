@@ -390,7 +390,7 @@ section { padding: clamp(3.5rem, 7vw, 6rem) 0; }
 .ticket::before { top: -9px; clip-path: inset(50% -3px -3px -3px); }
 .ticket::after { bottom: -9px; clip-path: inset(-3px -3px 50% -3px); }
 .ticket--mine time { background: var(--pink); color: var(--white); }
-.ticket--mine div::after { content: "My contribution"; display: inline-block; margin-top: .5rem; font-size: .78rem; font-weight: 700; background: var(--navy); color: var(--gold); padding: .15rem .6rem; border-radius: 999px; }
+.ticket--mine div::after { content: "My Major contribution"; display: inline-block; margin-top: .5rem; font-size: .78rem; font-weight: 700; background: var(--navy); color: var(--gold); padding: .15rem .6rem; border-radius: 999px; }
 .timeline-section { background: var(--mist); }
 @media (max-width: 560px) { .ticket { grid-template-columns: 96px 1fr; } .ticket::before, .ticket::after { left: calc(96px - var(--notch) / 2 - 1px); } .ticket time { font-size: .95rem; } }
 
